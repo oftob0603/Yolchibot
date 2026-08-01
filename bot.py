@@ -492,7 +492,7 @@ async def ask_phone(update: Update, context: ContextTypes.DEFAULT_TYPE):
             logger.warning("Shubhali holat haqida ogohlantirishda xatolik: %s", e)
 
     await update.message.reply_text(
-        "Rahmat! Arizangiz qabul qilindi. Tez orada siz bilan bog'lanishadi.",
+        "Rahmat! Buyurtmangiz qabul qilindi. Tez orada siz bilan bog'lanishadi. Yangi buyurtmalar uchun /start ni bosing!",
         reply_markup=ReplyKeyboardRemove(),
     )
 
