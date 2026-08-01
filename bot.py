@@ -375,9 +375,11 @@ async def role_chosen(update: Update, context: ContextTypes.DEFAULT_TYPE):
         upsert_user(user.id, user.username, user.first_name, role="driver", step="completed_driver", completed=1)
         await query.edit_message_caption(
             caption=(
-                "Siz \U0001F695 shofyor sifatida ro'yxatdan o'tdingiz.\n\n"
-                "Savollaringiz bo'lsa, quyidagi admin bilan bog'laning:\n"
-                f"\U0001F464 https://t.me/{ADMIN_USERNAME}"
+               (
+    "Siz 🚕 shofyor sifatida ro'yxatdan o'tdingiz.\n\n"
+    "Savollaringiz bo'lsa, quyidagi admin bilan bog'laning:\n\n"
+    f"➡️ @{ADMIN_USERNAME}"
+)
             )
         )
         return ConversationHandler.END
