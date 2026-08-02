@@ -353,7 +353,7 @@ async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
 
     keyboard = InlineKeyboardMarkup(
         [
-            [InlineKeyboardButton("\U0001F9CD Yo'lovchiman", callback_data=PASSENGER_CB)],
+            [InlineKeyboardButton("\U0001F3E0 Yo'lovchiman", callback_data=PASSENGER_CB)],
             [InlineKeyboardButton("\U0001F695 Shofyorman", callback_data=DRIVER_CB)],
         ]
     )
