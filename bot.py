@@ -377,7 +377,7 @@ async def role_chosen(update: Update, context: ContextTypes.DEFAULT_TYPE):
             caption=(
                (
     "Siz 🚕 shofyor sifatida ro'yxatdan o'tdingiz.\n\n"
-    "Savollaringiz bo'lsa, quyidagi admin bilan bog'laning:\n\n"
+    "Klentlarni olish uchun, pastdagi admin lichkasiga yozing:\n\n"
     f"➡️ @{ADMIN_USERNAME}"
 )
             )
